@@ -6,6 +6,7 @@
 
 // Core Layers
 export {default as ArcLayer} from './arc-layer/arc-layer';
+export {default as ArrowLayer} from './arrow-layer/arrow-layer';
 export {default as BitmapLayer} from './bitmap-layer/bitmap-layer';
 export {default as IconLayer} from './icon-layer/icon-layer';
 export {default as LineLayer} from './line-layer/line-layer';
